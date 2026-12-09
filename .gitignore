@@ -3,7 +3,8 @@ Thumbs.db
 Desktop.ini
 *.log
 .env
-.env.*
+.env.local
+node_modules/
 *.pem
 *.key
 .idea/

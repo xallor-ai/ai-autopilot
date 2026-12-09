@@ -1,0 +1,14 @@
+{
+  "name": "ai-autopilot",
+  "private": true,
+  "description": "Xallor AI ops hub. WeChat OA daily brief pipeline uses wechat-mp-cli.",
+  "scripts": {
+    "wechat": "wechat-mp-cli",
+    "wechat:context": "wechat-mp-cli context --compact",
+    "wechat:doctor": "wechat-mp-cli doctor --compact",
+    "wechat:reference": "wechat-mp-cli reference --compact"
+  },
+  "dependencies": {
+    "@fateforge/wechat-mp-cli": "1.0.12"
+  }
+}
