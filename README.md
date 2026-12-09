@@ -11,7 +11,7 @@ Xallor 的 AI 运营自动化仓库。用多个专职 Bot 把重复运营工作�
 | [docs/wechat-oa/README.md](docs/wechat-oa/README.md) | 体系总览 |
 | [日报模板](docs/wechat-oa/templates/daily-brief-v1/) | 可填写的 Markdown 与 HTML |
 | [2026-12-09 示例](docs/wechat-oa/examples/2026-12-09/article.md) | 完整 HTML 与对应 Markdown |
-| [docs/wechat-oa/小管.md](docs/wechat-oa/小管.md) | 大管家：接通微信，用法见 Skill |
+| [docs/wechat-oa/小管.md](docs/wechat-oa/小管.md) | 大管家：调度与微信接通 |
 | [skills/wechat-mp-cli/SKILL.md](skills/wechat-mp-cli/SKILL.md) | 本仓库叠加约束；命令以上游 Skill 为准 |
 | [docs/wechat-oa/bots/情报搜集官.md](docs/wechat-oa/bots/情报搜集官.md) | 采集、去重、留源 |
 | [docs/wechat-oa/bots/公众号内容主编.md](docs/wechat-oa/bots/公众号内容主编.md) | 核验、选题、写初稿 |
